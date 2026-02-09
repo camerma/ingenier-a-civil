@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ingeniería Civil & Consultoría</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        scroll-behavior: smooth;
+        background: #f4f6f8;
+        color: #333;
+    }
+
+    header {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        background: #0a3d62;
+        padding: 12px 30px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        z-index: 1000;
+    }
+
+    header h1 {
+        color: #fff;
+        font-size: 20px;
+        margin: 0;
+    }
+
+    nav a {
+        color: #fff;
+        margin-left: 20px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        text-decoration: underline;
+    }
+
+    section {
+        padding: 90px 40px;
+        max-width: 1200px;
+        margin: auto;
+    }
+
+    .hero {
+        background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("https://images.unsplash.com/photo-1503387762-592deb58ef4e") center/cover;
+        color: white;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .hero h2 {
+        font-size: 40px;
+        max-width: 600px;
+    }
+
+    .hero button {
+        margin-top: 20px;
+        padding: 14px 22px;
+        font-size: 16px;
+        background: #38ada9;
+        border: none;
+        color: white;
+        cursor: pointer;
+        border-radius: 4px;
+        width: fit-content;
+    }
+
+    .cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+
+    .card {
+        background: white;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        overflow: hidden;
+        transition: transform 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+    }
+
+    .card img {
+        width: 100%;
+        height: 160px;
+        object-fit: cover;
+    }
+
+    .card div {
+        padding: 15px;
+    }
+
+    .projects img {
+        width: 100%;
+        border-radius: 8px;
+        margin-bottom: 15px;
+    }
+
+    form {
+        display: grid;
+        gap: 10px;
+        max-width: 500px;
+    }
+
+    input, textarea {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    button.submit {
+        background: #0a3d62;
+        color: white;
+        padding: 12px;
+        border: none;
+        cursor: pointer;
+    }
+
+    footer {
+        background: #0a3d62;
+        color: white;
+        padding: 20px;
+        text-align: center;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Ingeniería & Consultoría</h1>
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#consultoria">Consultoría</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+<section id="inicio" class="hero">
+    <h2>Soluciones Integrales en Ingeniería Civil y Construcción</h2>
+    <p>Diseño, supervisión y consultoría técnica para proyectos de infraestructura.</p>
+    <button onclick="document.getElementById('contacto').scrollIntoView()">Solicitar Consultoría</button>
+</section>
+
+<section id="servicios">
+    <h2>Servicios</h2>
+    <div class="cards">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1581090700227-1e37b190418e">
+            <div>
+                <h3>Ingeniería Estructural</h3>
+                <p>Diseño y análisis de estructuras seguras y eficientes.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1590650046871-92c887180603">
+            <div>
+                <h3>Geotecnia</h3>
+                <p>Estudios de suelos y cimentaciones.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5">
+            <div>
+                <h3>Vías y Transporte</h3>
+                <p>Diseño y supervisión de carreteras y pavimentos.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="proyectos" class="projects">
+    <h2>Proyectos</h2>
+    <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd">
+    <p>Desarrollo y ejecución de proyectos de infraestructura urbana e industrial.</p>
+</section>
+
+<section id="consultoria">
+    <h2>Consultoría Técnica</h2>
+    <ul>
+        <li>Optimización de costos</li>
+        <li>Cumplimiento normativo</li>
+        <li>Gestión de riesgos</li>
+        <li>Soluciones sostenibles</li>
+    </ul>
+</section>
+
+<section id="nosotros">
+    <h2>Nosotros</h2>
+    <p>
+        Somos un equipo multidisciplinario de ingenieros civiles con amplia experiencia
+        en diseño, supervisión y consultoría de proyectos de construcción.
+    </p>
+</section>
+
+<section id="contacto">
+    <h2>Contacto</h2>
+    <form onsubmit="event.preventDefault(); alert('Mensaje enviado correctamente');">
+        <input type="text" placeholder="Nombre" required>
+        <input type="email" placeholder="Correo electrónico" required>
+        <input type="tel" placeholder="Teléfono">
+        <textarea rows="4" placeholder="Mensaje"></textarea>
+        <button class="submit">Enviar</button>
+    </form>
+</section>
+
+<footer>
+    © 2026 Ingeniería Civil & Consultoría · Todos los derechos reservados
+</footer>
+
+</body>
+</html>
